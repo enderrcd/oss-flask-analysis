@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+data/flask-repo/
+data/flask-repo.git/
+data/werkzeug-repo/
+data/tmp/
+.env
